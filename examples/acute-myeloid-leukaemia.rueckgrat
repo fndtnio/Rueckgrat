@@ -1,0 +1,324 @@
+# Acute myeloid leukaemia — the spine of ONE stratum: acute promyelocytic leukaemia
+#
+# Third disease. Written 2026-12-13 at Laufbild's request, as the blocking stage 2
+# that `films/acute-myeloid-leukaemia.lit.md` declared missing when it ran stage 3
+# out of order.
+#
+# WHAT THIS SPINE IS NOT. It is keyed to the Nordstern slug `acute-myeloid-leukaemia`
+# because that is the register's entity, and it spines **one of that record's four
+# strata**. The non-APL three-quarters — the disease most people called AML have —
+# is NOT here. That is a named hole, not an oversight, and it is at the bottom.
+#
+# THE SHAPE, IN ONE LINE. A chromosome breaks in a way that fuses two genes; the
+# protein that results sits on the places a maturation programme is read from and
+# holds it shut; the cells pile up as half-made things and the patient bleeds; two
+# drugs — one a vitamin derivative, one an arsenic salt — take the block off, and
+# the cells finish growing up instead of being killed. **It is the clearest case in
+# the register of curing a cancer by changing which genes are on.**
+#
+# WHY THAT MATTERS TO THE FORM. Polycythaemia vera was a brake stuck off.
+# Huntington was a repeat that grows. This one is a gene held shut by something
+# sitting on it, and the family has no file that says that — see `# WHAT BROKE`.
+#
+# HONESTY NOTE, AND IT IS LARGER HERE THAN IN EITHER EARLIER SPINE.
+# **Every `status` below is a PROPOSAL. Jeremy rates.** (`CLAUDE.md`: new spines
+# and status changes are his call; propose and wait.)
+# Steps 1, 3, 4, 5, 7 are written from the Nordstern record and from textbook
+# knowledge and carry no citation; they say so in `evidence`.
+# Steps 2, 6, 7b and 8 rest on papers read as abstracts only during the stage-3
+# pass, cited by DOI in `evidence`. **No full text was read for any of them.**
+# `s2-repress`'s second half rests on ONE paper, whose correction notice was read
+# on 2026-12-13 and is a figure-production fix that the notice says does not change
+# the conclusions.
+#
+# **THIS SPINE HAS NO `watch` LINES AT ALL, AND THAT IS THE FINDING.** Huntington's
+# spine has eleven. Polycythaemia vera's has nine. Every candidate here was opened
+# and rejected on inspection; the rejections are recorded in `# WHAT BROKE` because
+# they are what Laufbild exists to turn up.
+
+disease acute-myeloid-leukaemia : Nordstern `acute-myeloid-leukaemia` · Laufbild films/acute-myeloid-leukaemia · no Fallakte case
+
+# ======================== WHAT IS BROKEN, AND WHERE ========================
+
+step fusion : sequence
+  change     : in one marrow cell, chromosomes 15 and 17 break and swap ends. The
+               break joins the front of a gene called PML to most of a gene called
+               RARA, and the cell now carries a single gene that is half of each.
+               It is acquired, not inherited: it happens in one cell during a life,
+               and every leukaemic cell afterwards is that cell's descendant.
+  status     : established
+  evidence   : the translocation is present in essentially all cases of this
+               stratum and absent otherwise; it is the diagnostic test. Written
+               from the Nordstern record and textbook knowledge, uncited here.
+  refuted_if : cases of this stratum were routinely found without a rearrangement
+               of RARA, or the rearrangement were common in healthy marrow.
+
+step repression : molecule
+  change     : the fused protein still recognises the stretches of DNA that RARA
+               recognises — the control sites of a set of genes that, when read,
+               make a young white cell grow up. But where RARA would let go on a
+               signal, the fusion does not. It holds a silencing complex onto
+               those sites, and the genes stay shut.
+               **And it does more than hold it there.** The PML half tethers an
+               enzyme that chemically tags the silencing complex, and the tagged
+               complex silences harder. Fusions altered so they cannot recruit
+               that enzyme neither tag the complex nor transform cells.
+  status     : partial
+  evidence   : the first half — fusion binds, co-repressor retained, genes shut —
+               is long-standing and is what the next two steps' pharmacology was
+               built on; written uncited. The second half is one 2026 paper, read
+               as an abstract only: `10.1084/jem.20252333`, which states that
+               co-repressor binding onto the RARA moiety "is required for
+               hematopoietic progenitor immortalization" and that the PML half
+               tethers the SUMO-conjugating enzyme UBC9, "boosting its repressive
+               power". That paper's own framing is that why PML and RARA are the
+               preferred partners "has remained largely unsettled".
+  refuted_if : the fusion were shown not to occupy those control sites in
+               leukaemic cells, or fusions unable to retain the silencing complex
+               transformed cells just as well.
+  hole       : the tagging layer is ONE PAPER, abstract only, no full text read.
+               Its correction notice was read (2026-12-13) and fixes six dropped
+               blots and two misaligned labels in one figure panel, stating the
+               conclusions are unchanged — so it does not undermine the claim, and
+               the claim is still singly sourced. **Rate this step on one paper.**
+
+step blocked : cell
+  change     : a white cell on its way to being a neutrophil stops at the
+               promyelocyte stage. It cannot finish and it does not die, so it
+               keeps dividing as a half-made thing. The marrow fills with cells
+               that are neither working neutrophils nor dead.
+  status     : established
+  evidence   : the arrested promyelocyte is the defining appearance of this
+               stratum under a microscope and is what the morphological diagnosis
+               rests on. Written from the record and textbook knowledge, uncited.
+  refuted_if : the accumulating cells were shown to be arrested at a different
+               stage, or not arrested at all but simply proliferating faster.
+
+step coagulopathy-link : cell
+  change     : something about these accumulated half-made cells wrecks the
+               control of clotting, in both directions at once, and **we do not
+               know here what does.** Other acute leukaemias reach similar blast
+               counts without this. Two candidate mechanisms exist in the
+               literature and neither was read for this file, so no account is
+               offered — see `# WHAT IS DARK`.
+  status     : open
+
+step bleeding : body
+  change     : the accumulated cells drive a coagulopathy — the blood's clotting
+               control fails in both directions at once — and the patient
+               haemorrhages. **This is what kills, and it kills early.** It is the
+               reason this disease is a medical emergency on suspicion rather than
+               on diagnosis.
+  status     : established
+  evidence   : fatal haemorrhage is the predominant cause of early death in this
+               stratum. `10.3390/medsci13040300` (abstract only) states early
+               death within 30 days "remains unacceptably high, reaching up to 30%
+               in population-based studies", with fatal haemorrhage predominant,
+               and that "patients who survive the initial month generally achieve
+               excellent long-term outcomes". `10.1186/s13054-025-05743-7`
+               (abstract only) frames early death as "the main driver of overall
+               survival" by an independent systematic review.
+  refuted_if : early mortality in unselected populations were found comparable to
+               other acute leukaemias, or the coagulopathy were shown not to
+               account for the excess.
+  hole       : **the register and the population literature disagree in a way this
+               spine cannot settle.** Nordstern's record says early mortality in
+               APL *trial* populations is low — true — and the population figure is
+               up to 30%. The 30% is a RANGE QUOTED IN A REVIEW, not a pooled
+               estimate; the meta-analysis that may hold a pooled figure is
+               paywalled and was not read. Whether the record's window and
+               efficacy treatment should carry the population figure beside the
+               trial figure is Jeremy's call (lit pass F2).
+
+# ====================== WHAT TAKING IT OFF LOOKS LIKE ======================
+
+step ligand : molecule
+  change     : give a derivative of vitamin A at a dose far above anything in
+               food, and it binds the RARA half of the fusion. The silencing
+               complex lets go. The control sites are read again, and the
+               maturation programme that was shut runs.
+  status     : established
+  evidence   : all-trans retinoic acid induces remission in this stratum and in no
+               other leukaemia, and the response is lineage-specific and
+               reproducible since the late 1980s. Written from the record,
+               uncited here. `10.1002/ccr3.73830` (a case report, abstract only)
+               states that recognising the morphology "should prompt immediate
+               initiation of all-trans retinoic acid while awaiting confirmatory
+               testing" — which is the practice this step licenses.
+  refuted_if : retinoic acid produced the same responses in leukaemias without a
+               RARA rearrangement, or responses in this stratum were shown
+               independent of the fusion's occupancy.
+
+step degraded : molecule
+  change     : arsenic trioxide attacks the other half. It binds the PML portion
+               and sends the whole fusion protein to be destroyed, so the problem
+               is removed rather than overridden. Used with retinoic acid it cures
+               without cytotoxic chemotherapy.
+  status     : partial
+  evidence   : the ATRA-plus-arsenic combination is standard and chemotherapy-free
+               for non-high-risk disease; written from the record, uncited.
+               `10.34133/research.0696` (abstract only, ONE PATIENT) reports
+               arsenic resistance from A216V **in the unrearranged PML allele, not
+               in the fusion**, impeding "the ATO-induced destabilization and
+               degradation of the wild-type P/R oncoprotein".
+               `10.1021/acs.chemrestox.5c00087` (abstract only) reports on
+               purified domains that arsenic "cannot displace zinc ions under
+               physiological conditions but binds with zinc finger domains under
+               zinc-depletion in low-pH conditions".
+  refuted_if : arsenic were shown to cure without reducing the fusion protein, or
+               the fusion's destruction were shown to be a consequence of
+               differentiation rather than its cause.
+  hole       : **two separate contests, neither settled, and a drawing that shows
+               arsenic acting only on the fusion would be wrong.** The healthy copy
+               of the gene participates (one patient — a candidate, not a
+               consensus), and where on PML arsenic binds and under what conditions
+               is live at the chemistry level. Lit pass F4, F5.
+
+step maturation : cell
+  change     : the blocked cell finishes growing up. **The drug does not kill it —
+               it makes it grow up**, and the mature cell then dies on its own
+               schedule as a neutrophil does. This is why the treatment is not
+               chemotherapy and why its side effects are not chemotherapy's.
+  status     : established
+  evidence   : differentiation of blasts into mature granulocytes is observable in
+               treated patients and is the pharmacology the whole stratum is named
+               for in the register's own stratum note. Written from the record,
+               uncited here.
+  refuted_if : the blast count fell by cell death rather than maturation, or
+               mature cells in treated marrow were shown not to descend from the
+               leukaemic clone.
+
+step differentiation-syndrome : body
+  change     : **the cure has its own toll, and the toll is the cure working.** As
+               the blocked cells mature all at once, they release signals that
+               injure the lining of blood vessels: fluid shifts, the lungs fill,
+               organs fail. It is treated and it is survivable, and it is caused by
+               the treatment succeeding rather than failing.
+  status     : partial
+  evidence   : `10.1016/j.blre.2026.101419` (a 2026 review, abstract only) traces
+               the chain "from PML::RARA degradation to cytokine storm, endothelial
+               injury, and multi-organ damage". Nordstern's record rates this
+               stratum's treatment toll `minor` and names differentiation syndrome
+               and QT prolongation.
+  refuted_if : the syndrome occurred as often in patients whose blasts did not
+               differentiate, or were shown to be a direct drug toxicity
+               independent of maturation.
+  hole       : a review-level causal chain, abstract only. **No step of the chain
+               was read in a primary source**, and the spine should not be read as
+               asserting the cytokine mechanism specifically.
+
+step cure : population
+  change     : most people with this stratum are cured — not controlled, cured —
+               and most of them never receive cytotoxic chemotherapy. The disease
+               went from among the most rapidly fatal to the most curable subtype
+               of acute myeloid leukaemia inside one working lifetime.
+  status     : established
+  evidence   : `10.1080/14656566.2026.2749650` (a 2026 review, abstract only)
+               states this stratum "has evolved from one of the most rapidly fatal
+               neoplasms into the most curable acute myeloid leukemia subtype" with
+               "cure rates now approaching 100% in non-high-risk disease", and
+               names the remaining obstacles as early death and
+               relapsed/refractory disease. `10.3390/medsci13040300` gives cure
+               rates "exceeding 90%". This is a paradigm rather than one paper.
+  refuted_if : long-term relapse-free survival in unselected populations were
+               found substantially below the trial figures for reasons other than
+               early death.
+  hole       : **what the cure rate is conditional on is the whole of `bleeding`'s
+               hole.** Cure approaching 100% is among patients who survive the
+               first month. Relapsed disease has no standard of care — the one
+               trial of an added agent (`10.1038/s41408-025-01336-3`) had no
+               retrievable abstract and is not evidence here, and a 61-patient
+               series across 1991–2023 (`10.1016/j.clml.2024.01.015`) reports
+               practice rather than trial evidence, its numbers not in the
+               abstract.
+
+# ============================== WHAT IS DARK ==============================
+#
+# **ONE `open` STEP, AND NO HYPOTHESIS FILLS IT — ON PURPOSE.**
+#
+# `coagulopathy-link` sits between the cells piling up and the patient bleeding,
+# and it is the link that matters most in this disease, because **bleeding is what
+# kills and it kills in the first month.** Accumulated promyelocytes produce a
+# clotting disorder that other acute leukaemias with similar blast counts do not.
+# Why is a real question in the field.
+#
+# This spine does not answer it, and does not guess. **The stage-3 literature pass
+# never searched the coagulopathy** — its five queries were aimed at the fusion,
+# the drugs and the cure — so anything written here would be written from memory
+# about the one mechanism nobody checked. `open` carries no evidence and no
+# falsifier, which is exactly the right amount to carry.
+#
+# **Two candidate fillings are known to exist in the literature** and are named
+# here as a search target rather than as content: tissue-factor expression by the
+# blasts, and a hyperfibrinolytic mechanism involving annexin II. **Neither was
+# read.** Writing them as `hypothesis` blocks would give them evidence and
+# falsifiers this spine has not earned. **That is stage 3 work on a sixth query,
+# and it is the blocking next step for this file** — the same relationship the lit
+# pass had to the spine, now running the other way.
+#
+# Two further open questions that are NOT chain links and so are not steps:
+#
+# - **Why PML and RARA.** The 2026 paper proposing the tethering account says the
+#   question "has remained largely unsettled". Recorded in `repression`'s hole. A
+#   scene may show the tethering and **may not say this is why the partners are
+#   what they are.**
+# - **Whether the 30% early death is delivery rather than biology.** The field
+#   names recognition speed as the lever, which is an argument and not a
+#   measurement; nothing in the stage-3 pass tested it. Recorded in `bleeding`'s
+#   hole. It is a claim about a health system, and this language has no level for
+#   one — `population` is people, not services.
+#
+# =============================== WHAT BROKE ===============================
+#
+# The form held. **What broke is the family of models underneath it**, and this
+# spine's contribution is that every candidate was opened and rejected rather than
+# guessed at. Nine steps, zero `watch` lines. Each rejection, with the file read:
+#
+# 1. `schaltwerk transcription` — REJECTED for `repression`. It models a polymerase
+#    walking a template and writing a transcript, one base per event. Its own header
+#    says what it excludes: "Not here either: the promoter, the STAT5 pair at it,
+#    initiation as more than one step." **The whole of this disease is what sits on
+#    a promoter.** The one transcription file in the family models the part of
+#    transcription this disease does not involve.
+# 2. `strombild gene-express` — REJECTED for `repression`. It is positive
+#    autoregulation: a gene that switches itself on, bistable, production against
+#    decay. There is no node for something occupying a control site. It models
+#    production, not blockade.
+# 3. `strombild erythropoiesis` — REJECTED for `blocked` and `maturation`, and this
+#    is the near miss worth recording. It HAS a maturation cascade — progenitors
+#    surviving, dividing and maturing into red cells — which is structurally the
+#    right shape for a lineage halted mid-way. It is the wrong lineage, and
+#    **granulopoiesis has no file**. Pointing a granulocyte step at a red-cell model
+#    would be exactly the plausible guess this project refuses.
+# 4. `strombild erythropoiesis` again, for `repression` — REJECTED, and the reason is
+#    a distinction worth keeping. That file DOES have repression: "kidney -> epo is a
+#    REPRESSION ... `repress` is the inhibitory hill". But it is **repression of a
+#    FLOW RATE by a STOCK LEVEL** — more red cells, less EPO made. This disease needs
+#    **repression by OCCUPANCY** — a gene is shut because a protein is sitting on it,
+#    at no particular rate. The family has the first and not the second.
+# 5. `strombild cell-fate` — REJECTED for `blocked`. It offers a cell three fates:
+#    "REST — ... RIDE — cdk crosses the mitosis line ... DIE — damage drives apoptosis".
+#    **This disease needs a fourth fate, and it is the one that is missing:
+#    DIFFERENTIATE.** A promyelocyte that can neither finish maturing nor die is not
+#    expressible in a fate model whose only terminal state is death.
+# 6. `strangschrift` — REJECTED for `fusion`. Nothing in the family represents a
+#    translocation, a breakpoint or a gene that is half of two genes. The sequence
+#    level can say what a gene is and cannot say that two of them were joined.
+#
+# Four of those six are RUNGS — work on the existing languages would supply them.
+# Two are LANGUAGE CHANGES: repression-by-occupancy (4) and a differentiate fate (5)
+# are missing dimensions, not missing files.
+#
+# ============================= NAMED HOLES ================================
+#
+# - **THREE QUARTERS OF THE DISEASE IS NOT HERE.** The Nordstern record has four
+#   strata and this spine covers the one that is curable. The other three — what
+#   most people mean by AML — have a different mechanism, a different treatment and
+#   a far worse outcome, and none of it is spined. This is the largest hole in the
+#   file and it is deliberate.
+# - **No full text was read for any cited step.** Eight DOIs, all abstract-only in
+#   the stage-3 pass, three of them with no retrievable abstract at all.
+# - **No `watch` line resolves**, so the checker's model-existence pass covers
+#   nothing here. A spine that points at no model is a spine the three levels
+#   cannot check.
+# - **Every `status` is a proposal.** Jeremy rates.

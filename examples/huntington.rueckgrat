@@ -1,0 +1,289 @@
+# Huntington's disease — the spine
+#
+# The second disease, which this language's own CLAUDE.md said would break the
+# form: "the second disease is expected to break the form; let it, and record
+# what broke." What broke is at the bottom of this file.
+#
+# It is here because Laufbild is building a film of this disease and a film's
+# running order IS a spine. Polycythaemia vera went the other way round — the
+# case file first, then the spine, then the film. This one is spine first.
+#
+# THE SHAPE OF THIS DISEASE, IN ONE LINE, AND WHY THE FORM MATTERS HERE MORE
+# THAN IT DID FOR PV. Everyone knows the sentence: one gene, found in 1993,
+# fully penetrant. That sentence is a `sequence` step wired straight to a
+# `body` step, and this checker refuses it by name — "bad gene". The whole
+# disease is the middle, and the middle is three steps of which two are OPEN.
+#
+# HONESTY NOTE. Steps 1, 2, 8, 9 and 10 are written from the Nordstern record
+# (`huntington`) and from memory; they carry no citation and say so. Steps 3,
+# 5 and 6 rest on one paper, read and quoted:
+#   Handsaker et al., "Long somatic DNA-repeat expansion drives neurodegeneration
+#   in Huntington's disease", Cell 2025, 10.1016/j.cell.2024.11.038.
+# That paper is recent and it redraws the middle of this spine. One paper is
+# not a consensus; rate accordingly.
+
+disease huntington : Nordstern `huntington` · Laufbild films/huntington · no Fallakte case
+
+# ============================ WHAT IS INHERITED ============================
+
+step inherited-repeat : sequence
+  change     : near the start of HTT on chromosome 4 there is a CAG triplet
+               repeated over and over. Everyone has it; fifteen to thirty-five
+               copies is ordinary. An inherited tract of about forty or more is
+               the disease, and it is inherited rather than acquired — present
+               in every cell from the egg onward.
+  status     : established
+  evidence   : the gene was located in 1993 after a decade-long hunt; the
+               expansion is present in affected people and absent in
+               unaffected relatives; above about forty repeats penetrance is
+               complete. Written from the Nordstern record, uncited here.
+  refuted_if : affected people were routinely found with tracts in the normal
+               range, or carriers of forty-plus repeats commonly reached old
+               age unaffected.
+
+step length-sets-onset : sequence
+  change     : the longer the inherited tract, the earlier the disease starts.
+               Sixty repeats is a childhood illness; forty-one is an illness of
+               the sixties. A number, measured at birth, predicts a decade.
+  status     : established
+  evidence   : repeat length and age at onset correlate across large cohorts,
+               and juvenile cases carry the longest tracts. Uncited here.
+  refuted_if : age at onset were independent of inherited tract length.
+  hole       : inherited length accounts for only part of the variance in
+               onset. The rest is modifiers, and the strongest modifiers found
+               are genes for DNA MISMATCH REPAIR rather than genes with
+               anything to do with huntingtin. That is a clue about step 3 and
+               it was read as noise for years.
+
+# ====================== WHAT HAPPENS TO IT, AFTERWARDS ======================
+#
+# This is the part that did not exist in a textbook five years ago, and it is
+# the reason this spine is worth writing now.
+
+step tract-expands-somatically : sequence
+  change     : the inherited tract is not stable and it is not what a neuron
+               ends up carrying. In striatal projection neurons the repeat
+               EXPANDS during life, from the inherited forty-odd to a hundred,
+               two hundred, five hundred and more, while most of the body stays
+               near the length it started with. What is inherited is not the
+               toxic object. It is an unstable one.
+  status     : partial
+  evidence   : single-cell measurement of this repeat's length alongside
+               genome-wide RNA in the same cell: "the HTT CAG repeat expands
+               somatically from 40-45 to 100-500+ CAGs in SPNs" (Handsaker
+               2025). Decades of bulk somatic-instability data point the same
+               way, and the modifier genes in step 2 are the repair machinery
+               that would do it.
+  refuted_if : single-cell measurement found striatal projection neurons at or
+               near the inherited length throughout life.
+  hole       : rated `partial` rather than `established` deliberately — the
+               single-cell result is one paper, recent, and it carries the
+               middle of this spine. It wants replication before it is rated as
+               something that would survive a refutation attempt.
+
+step why-those-cells : cell
+  change : why the expansion runs fastest in striatal projection neurons. HTT
+           is expressed in essentially every cell and the repair machinery is
+           everywhere, and the disease begins in one small structure, every
+           time. This used to be asked as "why are these neurons vulnerable to
+           the protein". Step 3 changes the question to "why does the repeat
+           grow fastest here", which is a question about DNA maintenance in a
+           cell type, and a different field.
+  status : open
+
+step silent-expansion : cell
+  change     : between the inherited length and roughly a hundred and fifty
+               repeats, the expansion does nothing measurable to the cell. The
+               neuron is doing its job, normally, carrying a gene that would
+               look alarming on a report. THIS IS THE FORTY-YEAR SILENCE, and
+               before this step it had no mechanism — only the assertion that
+               something accumulates slowly.
+  status     : partial
+  evidence   : "somatic expansion from 40 to 150 CAGs had no apparent
+               cell-autonomous effect" (Handsaker 2025), measured as
+               genome-wide expression in cells of known repeat length.
+  refuted_if : neurons in the 40-150 band showed the transcriptional changes
+               seen above it.
+  hole       : one paper. See step 3.
+
+step threshold-and-loss : cell
+  change     : past roughly a hundred and fifty the same cell changes fast: it
+               loses the features that make it a striatal neuron, then loses
+               even the features it was holding OFF, switches on senescence and
+               apoptosis programmes, and is lost. So the cells do not decline
+               together and slowly. Each is well, and then each is quickly not,
+               at its own time, as its own tract crosses its own line.
+  status     : partial
+  evidence   : "SPNs with 150-500+ CAGs lost positive and then negative
+               features of neuronal identity, de-repressed senescence/apoptosis
+               genes, and were lost" (Handsaker 2025).
+  refuted_if : neurons were lost uniformly and gradually across the whole range
+               of repeat lengths, or the transcriptional collapse appeared well
+               below the threshold.
+  hole       : one paper. And the threshold is a number — about 150 — which
+               this language can only state in prose. See WHAT BROKE, below.
+
+# ======================= AND ONLY THEN, THE PROTEIN =======================
+
+step what-the-protein-does : molecule
+  change : what the long-glutamine protein actually does to a neuron once the
+           tract is long enough. Aggregation, transcriptional dysregulation,
+           mitochondrial failure and axonal transport defects are all
+           catalogued; which is load-bearing is argued, and whether the visible
+           aggregates are toxic, inert or protective is argued. This is the
+           step the whole field worked on for thirty years, and steps 3 to 6
+           suggest it occupies the last small fraction of a neuron's life
+           rather than the whole of it.
+  status : open
+
+# ========================== AND THEN THE PERSON ==========================
+
+step striatum-depleted : population
+  change     : enough projection neurons are lost that the striatum shrinks
+               measurably, and the shrinking is detectable years before anyone
+               has symptoms.
+  status     : established
+  evidence   : striatal and caudate volume loss on imaging precedes motor onset
+               in carriers followed prospectively. Written from memory and
+               uncited here.
+  refuted_if : striatal volume were normal at the time of motor onset.
+
+step the-illness : body
+  change     : involuntary movement, loss of voluntary motor control, cognitive
+               decline and psychiatric change, progressing over fifteen to
+               twenty years to death. The psychiatric features often come
+               first, which is why this disease belongs in a mental-health
+               bucket as well as a neurological one.
+  status     : established
+  evidence   : the clinical course is the best-characterised thing about this
+               disease. Uncited here.
+  refuted_if : the syndrome appeared without loss of striatal projection
+               neurons, or that loss occurred without the syndrome.
+
+step nothing-alters-the-course : body
+  change     : treatments reduce chorea and treat the psychiatric features.
+               None of them touches onset, progression or death. The most
+               advanced attempt, lowering huntingtin protein with an antisense
+               oligonucleotide, had its phase 3 halted in 2021 when the higher
+               dose did worse than placebo — a failure that came AFTER the
+               target was known with certainty, which is the single most
+               useful fact about this disease for anyone deciding what to work
+               on.
+  status     : established
+  evidence   : the Nordstern record rates `intervention: symptomatic`,
+               `capability: unsolved`, survival gain +0.00, and every blocker
+               `knowledge`. The trial halt is on the public record; uncited
+               here.
+  refuted_if : any treatment were shown to delay onset or slow progression.
+  hole       : whether huntingtin lowering is therapeutic at all — at what
+               dose, in what tissue, at what age — is NOT settled by that
+               failure. The record says so explicitly: it "did not answer it
+               either way."
+
+# ======================== THEORIES OF THE TWO GAPS ========================
+#
+# Two steps are open. Three theories below fill `why-those-cells`; two fill
+# `what-the-protein-does`, and those two are deliberately mutually exclusive —
+# this is the first spine where two theories of one gap CONTRADICT rather than
+# compose, which is itself a finding about the form.
+#
+# Only `repair-capacity` is active, and that is a reading of where the modifier
+# genetics points, not a rating. The two protein theories stay dark on purpose:
+# the field has not chosen, and neither will this file.
+
+hypothesis repair-capacity : fills why-those-cells
+  step repair-machinery-differs : cell
+    change     : the DNA mismatch-repair machinery that drives triplet
+                 expansion is not equally active in every cell type. Striatal
+                 projection neurons expand fastest because of what their repair
+                 machinery does, not because of anything about huntingtin.
+    evidence   : the strongest genetic modifiers of onset are mismatch-repair
+                 genes, and knocking those out in model animals slows or stops
+                 somatic expansion.
+    refuted_if : expansion rate across cell types bore no relation to the
+                 activity of those genes, or removing them left expansion
+                 unchanged.
+end
+
+hypothesis transcription-coupled : fills why-those-cells
+  step expansion-tracks-transcription : cell
+    change     : expansion is coupled to transcription through the repeat, so
+                 the cells that transcribe HTT hardest, or hold that stretch
+                 most open, expand fastest.
+    evidence   : triplet expansion is transcription-dependent in other repeat
+                 diseases.
+    refuted_if : HTT transcription rate across cell types bore no relation to
+                 expansion rate.
+end
+
+hypothesis no-dilution : fills why-those-cells
+  step post-mitotic-accumulation : cell
+    change     : a dividing cell dilutes an expansion among its descendants and
+                 a neuron cannot. The cells that lose are the ones that live
+                 longest without dividing, under the highest load.
+    evidence   : the affected cells are long-lived and post-mitotic; dividing
+                 tissues in the same person stay near the inherited length.
+    refuted_if : other long-lived post-mitotic neurons expanded as fast as
+                 striatal projection neurons and survived.
+end
+
+hypothesis aggregates-kill : fills what-the-protein-does
+  step inclusion-toxicity : molecule
+    change     : the long glutamine run makes the protein aggregate, and the
+                 aggregate is what poisons the neuron.
+    evidence   : inclusions are present in affected neurons and their abundance
+                 tracks repeat length.
+    refuted_if : neurons bearing inclusions survived longer than neurons
+                 without them in the same brain.
+end
+
+hypothesis aggregates-protect : fills what-the-protein-does
+  step inclusion-sequestration : molecule
+    change     : the aggregate is the cell's way of putting a dangerous protein
+                 somewhere it can do no harm. The toxic species is the soluble
+                 one, and an inclusion is a cell coping rather than a cell
+                 dying.
+    evidence   : in some systems neurons that form inclusions survive LONGER
+                 than those that do not.
+    refuted_if : removing the cell's ability to form inclusions left survival
+                 unchanged or improved it.
+end
+
+active repair-capacity
+
+# ============================== WHAT BROKE ==============================
+#
+# Recorded as this language's own rules require. The checker passes on this
+# file; everything below is a thing the FORM cannot say, not an error.
+#
+# 1. A STEP WHOSE SUBJECT IS A NUMBER. "About forty is the disease" and "about
+#    a hundred and fifty is where the cell dies" are the two hinges of this
+#    spine, and both are thresholds on a continuous quantity. `change:` is
+#    prose, so they are stated and nothing can check them, compare them, or
+#    notice if one is edited. PV had no step like this; every PV step was a
+#    change of state.
+#
+# 2. A STEP WITH A MECHANISM AND NO CONSEQUENCE. `silent-expansion` is a real,
+#    measured, decades-long process with — by measurement — no phenotype. The
+#    form assumes a step changes something downstream. This one's content is
+#    that it does not, yet.
+#
+# 3. THE LEVELS READ AS A LADDER AND THIS DISEASE GOES BACK DOWN. The checker
+#    only asks that the levels used are contiguous as a SET, so this file
+#    passes. But the mechanism runs sequence → cell → back to sequence (a
+#    cell-level machinery rewriting the gene, repeatedly, for forty years) →
+#    cell → molecule → population → body, and `derived.levels` reports a tidy
+#    ascent that the disease does not make. The form is not wrong; the REPORT
+#    is, and the fix is probably that a step may name what it acts on.
+#
+# 4. TWO THEORIES OF ONE GAP THAT CONTRADICT. `aggregates-kill` and
+#    `aggregates-protect` cannot both be true. The `active` mechanism composes
+#    theories — "several may be active at once, and they compose" — and has no
+#    way to mark two as exclusive. Activating both would produce a reading that
+#    is not a reading.
+#
+# 5. EVERY STEP IS UNWATCHED. Ten steps, zero `watch` lines, because no model
+#    in any Hamburg language holds any part of this disease. PV had nine of
+#    fifteen watched. This spine is not a map of models; it is the order to
+#    build them in, and `derived.unwatched` returning everything is the single
+#    most useful number this file produces.

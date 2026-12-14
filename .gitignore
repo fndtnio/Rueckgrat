@@ -1,0 +1,19 @@
+# Working notes and scratch stay local; the repo is the artifact.
+*.org
+private/
+
+# macOS / editor cruft
+.DS_Store
+*.swp
+*~
+.idea/
+.vscode/
+
+# Node, if tooling is ever added (there are no dependencies today)
+node_modules/
+npm-debug.log*
+
+# Local dev server: it serves the PARENT directory (the Hamburg root), which is
+# wrong and unsafe outside this working copy. Kept on disk, out of the repo.
+# Same reason Laufbild gitignores its own copy. README documents it anyway.
+serve.sh

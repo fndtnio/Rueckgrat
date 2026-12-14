@@ -1,0 +1,258 @@
+# polycythaemia vera — the spine
+#
+# From one mistyped base to a stroke, one step per vertebra. This is section 2
+# of the Fallakte case file (FND-C-0001) written as a chain a checker can read,
+# so the next disease cannot drift from the form and a hole cannot hide inside
+# a sentence.
+#
+# Each step says what changes and at what LEVEL. The levels are the Hamburg
+# tools' levels — sequence (Strangschrift), molecule (Schaltwerk), then cell,
+# population and body (Strombild) — so `watch` can point at the model that
+# shows the step, or stay empty and say so. `established` would survive a
+# refutation attempt; `partial` is real with unsettled terms; `open` names a
+# gap and makes no claim. A `hole` is the named unknown INSIDE a rated step.
+#
+# HONESTY NOTE. The evidence and falsifiers below are written from the case
+# file and from memory. None carries a citation yet; sourcing them is a later
+# rung, not this one. Two places differ from the case-file table on purpose
+# and are marked [CHANGED].
+
+disease polycythaemia-vera : Nordstern FND-D-0145 · Fallakte FND-C-0001
+
+step mutation : sequence
+  change     : one haematopoietic stem cell acquires a point mutation in JAK2 —
+               valine 617 becomes phenylalanine. Somatic: one cell, during life,
+               not inherited and not passed on.
+  status     : established
+  evidence   : the mutation knocked into a mouse produces too many red cells;
+               patients without V617F mostly carry a different mutation in the
+               same gene (exon 12) and get the same disease; a higher mutant
+               fraction goes with more disease and more thrombosis.
+  refuted_if : a V617F knock-in animal kept a normal red cell mass, or the
+               mutation were absent from the erythroid clone in PV marrow.
+  watch      : strangschrift jak2-sites
+
+step first-event : sequence
+  change : whether V617F is the FIRST mutation in the clone. In some patients
+           TET2 or DNMT3A arrived first, and the order appears to decide which
+           disease results.
+  status : open
+
+step why-that-cell : cell
+  change : why that cell, that base, that person. With a sensitive assay the
+           mutation is found in about one adult in thirty; the disease occurs in
+           about one person in a hundred thousand a year. The mutation is
+           roughly three thousand times commoner than the disease, so "it is the
+           mutation" is true of the red cells and false as an account of who
+           becomes ill.
+  status : open
+
+step brake-off : molecule
+  change     : V617 sits in the pseudokinase domain (JH2), which holds the kinase
+               domain shut. The substitution loosens that restraint.
+  status     : established
+  evidence   : the V617F kinase signals with no ligand present; other JH2
+               mutations and JH2 deletion activate the kinase the same way.
+  refuted_if : a V617F kinase were silent without ligand in a cell with no
+               receptor signalling of its own.
+  hole       : HOW the substitution releases the brake — the structural
+               mechanism — is not settled.
+  watch      : schaltwerk jak2-brake, schaltwerk jak2-v617f
+
+step ligand-free-signalling : molecule
+  change     : the unrestrained kinase phosphorylates the erythropoietin
+               receptor's tyrosines and then STAT5, with no erythropoietin bound
+               anywhere.
+  status     : established
+  evidence   : constitutive STAT5 phosphorylation in V617F cells with no
+               erythropoietin, abolished by inhibiting JAK2.
+  refuted_if : STAT5 phosphorylation in V617F cells still required
+               erythropoietin.
+  watch      : schaltwerk jak2-stat5
+
+step off-switch : molecule
+  change     : the off switches are still there. A phosphatase removes the
+               phosphate; SOCS1 grips the kinase's own phosphotyrosine and takes
+               it to be destroyed. The disease is a stuck ON switch the OFF
+               switch cannot keep up with, not a broken off switch.
+  status     : partial
+  evidence   : the negative regulators are present and expressed in PV cells and
+               the mutant kinase is still turned over; the clone is held, not
+               unbounded.
+  refuted_if : PV clones routinely carried loss-of-function in SOCS1 or SHP-1,
+               or the mutant kinase escaped degradation.
+  hole       : [CHANGED from `established`] one report, from memory and unread,
+               has the V617F kinase escaping SOCS3 specifically. If that holds,
+               one of the off switches IS partly broken, and the sentence above
+               is too clean. Read the paper; then rate it.
+  watch      : schaltwerk jak2-off
+
+step stat5-to-nucleus : molecule
+  change     : phosphorylated STAT5 pairs, enters the nucleus, and binds its
+               motif in target promoters.
+  status     : established
+  evidence   : nuclear phospho-STAT5 in PV erythroid cells; STAT5 target genes
+               induced without erythropoietin; in mice, V617F disease needs STAT5.
+  refuted_if : erythropoietin-independent growth of V617F cells survived the
+               loss of STAT5.
+  hole       : which targets matter HERE — for survival and maturation without
+               erythropoietin — is open.
+  watch      : strangschrift stat5-target, schaltwerk transcription
+
+step epo-independent-maturation : cell
+  change     : the mutant erythroid progenitor survives and matures without
+               erythropoietin — the 1974 observation (endogenous erythroid
+               colonies) that waited thirty-one years for its cause.
+  status     : established
+  evidence   : erythroid colonies grow from PV marrow in culture with no added
+               erythropoietin, and they carry the mutation.
+  refuted_if : endogenous colonies from PV patients were wild-type at JAK2.
+  watch      : strombild erythropoiesis-pv
+
+step clonal-expansion : population
+  change     : the mutant stem cell out-renews its neighbours and its descendants
+               grow, over decades, from one cell to a large fraction of the
+               marrow.
+  status     : established
+  evidence   : single-cell lineage trees date the mutation to childhood or before
+               birth, decades before diagnosis; serial measurement in carriers
+               shows the mutant fraction rising over years.
+  refuted_if : the mutant fraction in carriers never rose with time, or lineage
+               trees put the mutation shortly before diagnosis.
+  hole       : what the advantage is MADE OF, and why some carriers' clones
+               shrink. The measured advantage does not predict who gets ill.
+  watch      : strombild clonal-escape
+
+step red-cell-mass-rises : body
+  change     : once enough of the marrow descends from that cell, the red cell
+               mass rises above the loop's setpoint.
+  status     : established
+  evidence   : red cell mass measured by isotope dilution is raised in PV, and
+               haematocrit tracks the mutant fraction across patients.
+  refuted_if : red cell mass were normal at a high mutant fraction.
+  watch      : strombild clonal-escape
+
+step iron-consumed : body
+  change     : building the extra red cell mass consumes iron, and the body holds
+               only a few grams. The growth phase draws the stores down, so a
+               substantial share of patients are already iron deficient when
+               they are found.
+  status     : established
+  evidence   : low ferritin and absent stainable marrow iron at diagnosis in a
+               large fraction of untreated PV.
+  refuted_if : iron stores at diagnosis were normal as often as in the general
+               population.
+  watch      : strombild iron
+
+step hepcidin-suppressed : body
+  change     : the over-driven marrow suppresses hepcidin, which opens the iron
+               gate, so the body increases the iron supply to the clone. Iron
+               deficiency opens the same gate further.
+  status     : established
+  evidence   : hepcidin is low for the iron status in untreated PV;
+               erythroferrone from erythroblasts suppresses hepcidin.
+  refuted_if : hepcidin were raised, or normal for the iron status, in untreated
+               PV.
+  watch      : strombild iron
+
+step epo-turned-down : body
+  change     : the kidney reads the extra oxygen and turns erythropoietin DOWN,
+               to a fraction of normal. The sensor is intact; it is shouting
+               "enough" at a marrow that has stopped listening. High red cells
+               with low erythropoietin is the loop's fingerprint, and the
+               diagnostic signature.
+  status     : established
+  evidence   : subnormal serum erythropoietin is a diagnostic criterion for PV
+               and separates it from secondary erythrocytosis, where
+               erythropoietin is raised.
+  refuted_if : serum erythropoietin in PV were as high as in hypoxic
+               erythrocytosis.
+  watch      : strombild erythropoiesis-pv, strombild clonal-escape
+
+step thrombosis : body
+  change     : viscosity rises with the haematocrit, and platelets, leukocytes
+               and endothelium are activated too. The result is thrombosis —
+               stroke, myocardial infarction, clots in the hepatic and portal
+               veins. This is what kills.
+  status     : partial
+  evidence   : holding the haematocrit below 45% gave about a quarter of the
+               cardiovascular deaths and major thromboses of a 45–50% target,
+               in a randomised trial (CYTO-PV).
+  refuted_if : lowering the haematocrit left the thrombosis rate unchanged.
+  hole       : [CHANGED: now explicit] lowering the haematocrit lowers the risk
+               and does NOT abolish it. The share carried by leukocytes,
+               platelets and endothelium has no model, which is why `watch` is
+               empty.
+
+step transformation : population
+  change : in a minority, the clone goes on to myelofibrosis or acute leukaemia.
+           Additional mutations (TP53 among them) are catalogued; nothing
+           predicts it in a patient, and no treatment is shown to prevent it.
+  status : open
+
+# ======================== THE THEORIES ========================
+#
+# Everything above is the shared evidence every theory must survive. A
+# hypothesis is a theory of ONE gap — it names the open step or the hole it
+# fills — and its steps carry no status, because the block is the status.
+# Each still says what would kill it. `active` picks which theories the spine
+# is read with; swap it and re-check. Several may be active at once, and they
+# compose: these four are not exclusive.
+#
+# The four below are the case file's own candidates (Q1, Q7, Q8). The active
+# one is the one the case file calls the authors' leading suggestion for the
+# shrinking clones; that is a reading, not a rating.
+
+hypothesis self-renewal-signalling : fills clonal-expansion
+  step ligand-free-self-renewal : molecule
+    change     : the mutant kinase signals through the stem cell's own
+                 self-renewal receptor (thrombopoietin's, MPL) with no ligand,
+                 the way it does through the erythropoietin receptor. The
+                 advantage is a property of the mutation.
+    evidence   : the same kinase sits under MPL; V617F mice show expanded stem
+                 cells.
+    refuted_if : V617F stem cells had no self-renewal advantage in a mouse
+                 lacking MPL, or in a host with no thrombopoietin.
+end
+
+hypothesis inflammation-selects : fills clonal-expansion
+  step inflammatory-niche : population
+    change     : chronic inflammation harms wild-type stem cells more than
+                 mutant ones, so the mutant fraction rises whenever the marrow
+                 is stressed. The advantage is a property of the host's
+                 environment, and it varies with it.
+    evidence   : V617F cells are reported fitter than wild-type under
+                 inflammatory cytokines; carriers with higher inflammatory
+                 markers progress more.
+    refuted_if : the mutant fraction grew at the same rate in carriers with and
+                 without chronic inflammation, or anti-inflammatory treatment
+                 left the slope unchanged.
+end
+
+hypothesis prior-event : fills clonal-expansion
+  step first-hit-licenses : sequence
+    change     : an earlier mutation (TET2, DNMT3A) is what makes a JAK2 clone
+                 able to expand. The advantage is a property of the cell's
+                 history, and the earlier event is the target.
+    evidence   : in patients where TET2 came first the disease differs from
+                 those where JAK2 came first.
+    refuted_if : carriers whose clone expanded had no prior mutation as often
+                 as those whose clone did not.
+end
+
+hypothesis immune-control : fills clonal-expansion
+  step adaptive-surveillance : population
+    change     : an adaptive immune response recognises the mutant kinase and
+                 restrains or removes the clone. The advantage is not a
+                 constant of the person: something switched it, and that is
+                 why twelve of sixty-seven followed carriers had a shrinking
+                 clone. The first thing resembling a natural control of the
+                 clone, and a direction that is not a kinase inhibitor.
+    evidence   : clones that expand for years and then decline; V617F-derived
+                 peptides are presented and T cells against them exist.
+    refuted_if : shrinking clones were as common in immunosuppressed carriers,
+                 or clone trajectories bore no relation to any measure of
+                 immune response.
+end
+
+active immune-control
