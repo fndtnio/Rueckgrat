@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Rückgrat: a disease written as a chain of steps a checker can read"
+abstract: "One step per vertebra, each carrying a level (sequence · molecule · cell · population · body), a status, its evidence, what would refute it, and a pointer to the model where it can be watched. Not a fourth modelling level but the spine the other three hang off. A step rated `open` makes no claim, and the checker refuses to let it carry either evidence or a falsifier; a sequence step wired straight to a body step is refused by name as a bad gene. Three diseases ship as examples, and the third can be watched nowhere at all — which the report prints as the list of things worth building."
+type: software
+authors:
+  - family-names: "Schwartz"
+    given-names: "Jeremy"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # add if you have one
+license: MIT
+repository-code: "https://github.com/fndtnio/Rueckgrat"
+url: "https://fndtn.io"
+keywords:
+  - "disease modelling"
+  - "mechanism"
+  - "domain-specific language"
+  - "falsifiability"
+  - "knowledge representation"
+  - "javascript"
+  - "svg"
+version: 0.1.0
+date-released: 2026-12-14
